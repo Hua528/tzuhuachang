@@ -1,5 +1,3 @@
-const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('.main-nav');
 const contactForm = document.querySelector('#contact-form');
 const contactModal = document.querySelector('#contact-modal');
 const contactTrigger = document.querySelector('.contact-trigger');
@@ -11,22 +9,6 @@ function setContactStatus(message, state = '') {
   if (!contactStatus) return;
   contactStatus.textContent = message;
   contactStatus.dataset.state = state;
-}
-
-function setupNavigation() {
-  if (!menuButton || !navigation) return;
-
-  menuButton.addEventListener('click', () => {
-    const isOpen = navigation.classList.toggle('open');
-    menuButton.setAttribute('aria-expanded', String(isOpen));
-  });
-
-  navigation.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      navigation.classList.remove('open');
-      menuButton.setAttribute('aria-expanded', 'false');
-    });
-  });
 }
 
 function setupContactForm() {
@@ -295,7 +277,6 @@ function setupGraphicPortfolio() {
   });
 }
 
-setupNavigation();
 setupContactForm();
 setupTypewriter();
 setupSkillMeters();
