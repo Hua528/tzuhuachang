@@ -71,11 +71,13 @@ a { color:inherit; text-decoration:none; }
 @media (prefers-reduced-motion:reduce) { .job-body,.job-shape,.job-body::before,.job-body::after { transition:none; } }
 @media (max-width:700px) { .job-body::before,.job-body::after { right:-16px; left:-12px; } }
 .job-meta { color:var(--muted); font-size:12px;     padding-top: 9px;}
-.job-shape { --job-shape-size:8px; display:block; position:absolute; top:calc(40px + (27.6px - var(--job-shape-size))/2); left:calc(255px - var(--job-shape-size)/2); width:var(--job-shape-size); height:var(--job-shape-size); background:var(--accent); transform:rotate(45deg); }
+.job-shape { --job-shape-size:8px; display:block; position:absolute; top:calc(40px + (27.6px - var(--job-shape-size))/2); left:calc(260px - var(--job-shape-size)/2); width:var(--job-shape-size); height:var(--job-shape-size); background:var(--accent); transform:rotate(45deg); }
 .job-body h3 { margin:0 0 2px; font-size:23px; font-family:monospace; letter-spacing:2px; }
 .job-title-main { display:inline-block; line-height:1.2; }
 .job-body h3 small { color:var(--accent); font-size:15px; font-weight:900; font-style:italic; }
-.company { margin:0 0 12px; font-size:13px; font-weight:700; letter-spacing:1px; }
+.company { margin:0 0 12px; font-size:13px; font-weight:700; letter-spacing:1px; transition:color .25s ease; }
+.job:hover .company,.job:focus-within .company { color:#d76a6a; }
+.company a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
 .job-body>p:last-of-type { max-width:650px; margin:0; color:var(--muted); font-size:14px; line-height:1.9; letter-spacing:1px;}
 .skills { padding-bottom:110px; }
 .skills-grid { display:grid; grid-template-columns:350px 1fr; gap:100px; margin-top:55px; }
